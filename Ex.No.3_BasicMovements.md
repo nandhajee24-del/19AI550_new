@@ -1,6 +1,6 @@
 # Ex.No: 3  Basic movements in Unity 
 ### DATE:10/3/2026                                                                           
-### REGISTER NUMBER : 212224230217
+### REGISTER NUMBER : 212225040271
 ### AIM: 
  To learn the basic movements translation,scaling and rotation of game objects through code.
 ### Procedure:
